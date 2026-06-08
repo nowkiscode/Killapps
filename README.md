@@ -34,6 +34,7 @@
 1. 릴리즈 또는 배포된 `Killapps.dmg` 파일을 다운로드하여 실행합니다.
 2. `Killapps` 앱 아이콘을 우측의 `Applications` 폴더로 드래그 앤 드롭합니다.
 3. 응용 프로그램 폴더에서 `Killapps`를 실행합니다.
+4. https://github.com/nowkiscode/Killapps/releases <-여기서 다운로드
 
 ## 💻 사용법 (Usage)
 
